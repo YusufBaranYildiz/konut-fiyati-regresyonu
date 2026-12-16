@@ -19,10 +19,8 @@
 *.json
 *.parquet
 *.feather
-*.table
-*.data
 
-# Model ağırlıkları, özellik dosyaları ve veritabanları
+# Model ağırlıkları ve veritabanları
 *.h5
 *.keras
 *.pt
@@ -34,17 +32,12 @@
 *.npy
 *.npz
 *.db
-*.sqlite
-*.sqlite3
+*.sqlite*
 *.zip
 *.tar
 *.gz
-*.mp3
-*.wav
 
-# Büyük yerel klasörler ve üretilen çıktılar
-cell_images/cell_images/
-fashion/images/
-parcalar/
+# Yerel eğitim çıktıları
 catboost_info/
-bana_her_sey_yakisir/
+submission.csv
+house_price_model.pkl
